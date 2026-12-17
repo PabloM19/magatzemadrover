@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "maqueta-adrover",
+  "redirects": [
+    { "source": "/maqueta-adrover/:path*", "destination": "/:path*", "permanent": false }
+  ]
+}
